@@ -6,7 +6,7 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
-Nothing yet.
+- Refresh the Rust HTTP dependency tree while preserving the minimum supported compiler.
 
 ## [0.1.1] - 2026-06-21
 
